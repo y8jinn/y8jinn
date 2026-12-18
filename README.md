@@ -1,7 +1,5 @@
 ### Hello 👋
 
-<a href="https://y8jinn.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Tistory-000000?style=flat-square&logo=Tistory&logoColor=white"/></a>
-<a href="https://www.instagram.com/_y8jin/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white"/></a>
 
 😄 I'm Yoojin Jeong   <br/><br/>
 🇰🇷 Dongguk University Undergraduate (2020.03 ~ 2025.02) - Majoring in Management Information System & Data Science Software   <br/><br/>
